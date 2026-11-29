@@ -1,0 +1,10 @@
+{"editoria": "agenda", "assunto": "Abertura do Natal Imperial 2026, adiada pela chuva para quinta-feira, 3 de dezembro, no Palácio de Cristal, Centro de Petrópolis; Concerto Natalino do Coral de Petrópolis no Teatro Imperial na mesma noite",
+ "fontes": ["https://aconteceempetropolis.com.br/2026/11/26/abertura-do-natal-imperial-e-adiada-para-a-proxima-semana/", "https://soupetropolis.com/2026/11/19/natal-imperial-2026-ja-tem-data-para-comecar-em-petropolis-confira-o-que-se-sabe-sobre-o-evento/", "https://www.petropolisemcena.com.br/2026/11/8-eventos-natalinos-para-curtir-em.html"],
+ "slides": [
+  {"tipo": "capa", "chapeu": "Quinta, 3 de dezembro", "titulo": "O Natal Imperial abre", "subtitulo": "Depois da chuva adiar a estreia, a festa de Natal de Petrópolis começa no Palácio de Cristal"},
+  {"tipo": "texto", "titulo": "Adiado pela <em>chuva</em>", "texto": "A abertura estava marcada para 27 de novembro. A chuva atrasou a montagem das estruturas externas e a prefeitura remarcou para quinta-feira, 3 de dezembro. A programação segue até 4 de janeiro."},
+  {"tipo": "lista", "titulo": "O que tem no <em>Palácio</em>", "itens": ["Árvore iluminada e decoração de Natal", "A Casinha do Papai Noel", "Corais e apresentações musicais", "Espetáculos e oficinas", "Gastronomia"]},
+  {"tipo": "texto", "titulo": "Na mesma <em>noite</em>", "texto": "Às 20h, o Coral de Petrópolis faz o Concerto Natalino no Teatro Imperial, na Rua General Osório, 192. Ingressos a partir de R$ 25."},
+  {"tipo": "servico", "titulo": "Para <em>ir</em>", "linhas": [["Quando", "Quinta (3/12). Programação até 4 de janeiro"], ["Onde", "Palácio de Cristal, Rua Alfredo Pachá, Centro"], ["Quanto", "Gratuito"], ["Atenção", "A data já mudou uma vez. Confira os canais oficiais da prefeitura antes de sair"]]},
+  {"tipo": "casa", "foto": "fotos/IMG_2697.jpg", "titulo": "Na volta, a mesa posta", "texto": "Do Centro a Itaipava é um pulo. O jantar de Natal da turma pode ser na mesa para 10 da Casa Onze."}
+ ]}
