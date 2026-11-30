@@ -1,0 +1,24 @@
+{
+  "editoria": "roteiro",
+  "assunto": "Bate-volta ao Vale das Videiras, zona rural de Petrópolis no distrito de Araras, a cerca de 45 minutos de Itaipava",
+  "fontes": [
+    "https://www.maladeaventuras.com/vale-das-videiras-rj/"
+  ],
+  "slides": [
+    {"tipo": "capa", "chapeu": "A 45 minutos de Itaipava", "titulo": "Um dia nas Videiras", "subtitulo": "Cachoeira, mirante e almoço sem pressa na zona rural de Petrópolis"},
+    {"tipo": "texto", "titulo": "Onde <em>fica</em>", "texto": "O Vale das Videiras é zona rural de Petrópolis, no distrito de Araras, entre Petrópolis, Paty do Alferes e Miguel Pereira. De Itaipava, são cerca de 45 minutos de carro."},
+    {"tipo": "lista", "titulo": "O que <em>fazer</em>", "itens": [
+      "Cachoeira Sete Quedas: a poucos minutos da estrada, sem trilha, com poços rasos para as crianças",
+      "Mirante da Cuca: trilha de cerca de 4 km, com o começo mais íngreme",
+      "Trilhas de bike pela região, com aluguel no Galpão Caipira",
+      "Almoço no Nas Videiras ou truta no Lá na Beth"
+    ]},
+    {"tipo": "servico", "titulo": "Como <em>chegar</em>", "linhas": [
+      ["Saída", "BR-040, saída 65, na altura de Itaipava"],
+      ["Caminho", "Estrada Bernardo Coutinho, sentido Araras, e depois RJ-117"],
+      ["Chegada", "O Vale fica na altura do km 18 da RJ-117"],
+      ["Dica", "Confira os horários dos restaurantes antes de sair"]
+    ]},
+    {"tipo": "casa", "foto": "fotos/e57190e6.jpg", "titulo": "Na volta, a piscina", "texto": "Do vale para o deck da Casa Onze, com a mata em volta e a tarde ainda inteira."}
+  ]
+}
