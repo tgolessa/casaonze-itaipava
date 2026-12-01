@@ -1,0 +1,63 @@
+{
+ "gancho": "24 de dezembro na Casa Onze",
+ "largura_gancho": 28,
+ "cenas": [
+  {
+   "foto": "fotos/varanda-canto.jpg",
+   "dur": 1.3,
+   "zoom": "in",
+   "cx": 0.5,
+   "texto": "9h: café na varanda"
+  },
+  {
+   "foto": "fotos/84c52380.jpg",
+   "dur": 1.2,
+   "zoom": "out",
+   "texto": "11h: piscina com os primos"
+  },
+  {
+   "foto": "fotos/churrasqueira.jpg",
+   "dur": 1.2,
+   "zoom": "in",
+   "cx": 0.45,
+   "texto": "13h: churrasco"
+  },
+  {
+   "foto": "fotos/daybed.jpg",
+   "dur": 1.2,
+   "zoom": "out",
+   "cx": 0.5,
+   "texto": "15h: cochilo na varanda"
+  },
+  {
+   "foto": "fotos/IMG_3945.jpg",
+   "dur": 1.2,
+   "zoom": "in",
+   "texto": "18h: pôr do sol"
+  },
+  {
+   "foto": "fotos/sala-sofa.jpg",
+   "dur": 1.2,
+   "zoom": "out",
+   "cx": 0.35,
+   "texto": "20h: família reunida"
+  },
+  {
+   "foto": "fotos/jantar-mesa.jpg",
+   "dur": 1.3,
+   "zoom": "in",
+   "cx": 0.5,
+   "texto": "22h: a ceia"
+  },
+  {
+   "foto": "fotos/quarto-rosa.jpg",
+   "dur": 2.4,
+   "zoom": "in",
+   "cx": 0.5,
+   "texto": "Última data para o Natal\nReservas no link da bio",
+   "tam": 76,
+   "largura": 26,
+   "pos": "baixo"
+  }
+ ]
+}

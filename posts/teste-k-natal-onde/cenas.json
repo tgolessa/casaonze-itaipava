@@ -1,0 +1,64 @@
+{
+ "gancho": "Onde a sua família vai passar o Natal?",
+ "largura_gancho": 22,
+ "cenas": [
+  {
+   "foto": "fotos/varanda-vista.jpg",
+   "dur": 1.5,
+   "zoom": "in",
+   "cx": 0.55,
+   "texto": "Aqui, na serra"
+  },
+  {
+   "foto": "fotos/sala-integrada.jpg",
+   "dur": 1.1,
+   "zoom": "out",
+   "cx": 0.3,
+   "texto": "Uma sala pra todo mundo"
+  },
+  {
+   "foto": "fotos/jantar-gourmet.jpg",
+   "dur": 1.1,
+   "zoom": "in",
+   "cx": 0.62,
+   "texto": "Mesa para a ceia"
+  },
+  {
+   "foto": "fotos/churrasqueira.jpg",
+   "dur": 1.0,
+   "zoom": "out",
+   "cx": 0.45,
+   "texto": "Churrasco no dia 25"
+  },
+  {
+   "foto": "fotos/84c52380.jpg",
+   "dur": 1.0,
+   "zoom": "in",
+   "texto": "Piscina pros primos"
+  },
+  {
+   "foto": "fotos/quarto-verde-2.jpg",
+   "dur": 1.0,
+   "zoom": "out",
+   "cx": 0.5,
+   "texto": "4 quartos"
+  },
+  {
+   "foto": "fotos/quarto-azul-2.jpg",
+   "dur": 1.0,
+   "zoom": "in",
+   "cx": 0.5,
+   "texto": "Até 10 pessoas"
+  },
+  {
+   "foto": "fotos/jantar-vista.jpg",
+   "dur": 2.4,
+   "zoom": "in",
+   "cx": 0.45,
+   "texto": "Abriu uma data para o Natal\nReservas no link da bio",
+   "tam": 76,
+   "largura": 28,
+   "pos": "baixo"
+  }
+ ]
+}
