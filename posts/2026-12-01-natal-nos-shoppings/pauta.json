@@ -1,0 +1,9 @@
+{"editoria": "agenda", "assunto": "Programação gratuita de Natal nos sábados de dezembro nos shoppings Vilarejo e Itaipava, em Itaipava: Papai Noel, gincanas com duendes e Concerto Imperial de Natal",
+ "fontes": ["https://soupetropolis.com/agenda/natal-do-shopping-vilarejo/", "https://soupetropolis.com/agenda/natal-no-shopping-itaipava/", "https://soupetropolis.com/2026/11/30/agenda-da-semana-natal-imperial-concerto-natalino-e-mais-de-35-eventos-em-petropolis"],
+ "slides": [
+  {"tipo": "capa", "chapeu": "Sábados de dezembro · grátis", "titulo": "Natal em Itaipava", "subtitulo": "Papai Noel, duendes e concerto nos dois shoppings do vale, sem pagar ingresso"},
+  {"tipo": "lista", "titulo": "Shopping <em>Vilarejo</em>", "itens": ["5/12, 15h: gincanas de Natal com os Duendes", "12/12, 18h: Concerto Imperial de Natal, com orquestra e Sabrina Korgut", "13/12, 17h: Ballet Thais Lechuga", "18/12, 18h: alunos da Fábrica de Sons"]},
+  {"tipo": "lista", "titulo": "Shopping <em>Itaipava</em>", "itens": ["5/12, 15h: Cortejo de Natal com o Papai Noel", "12/12, 15h: Cortejo de Natal com o Papai Noel", "19/12, 15h: Papai Noel", "19/12, 18h: Larissa Viana, piano e voz"]},
+  {"tipo": "servico", "titulo": "Para <em>ir</em>", "linhas": [["Quando", "Sábados 5, 12 e 19/12, a partir das 15h"], ["Onde", "Shopping Vilarejo (Estrada União e Indústria, 10.035) e Shopping Itaipava"], ["Quanto", "Gratuito. As oficinas do Clube Pause no Vilarejo são pagas"], ["Inscrição", "Gincanas: por ordem de chegada, uma hora antes"]]},
+  {"tipo": "casa", "foto": "fotos/IMG_2696.jpg", "titulo": "Depois, a mesa cheia", "texto": "As crianças voltam com história do Papai Noel. Na Casa Onze, tem forno de pizza e mesa para dez."}
+ ]}
