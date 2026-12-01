@@ -1,0 +1,76 @@
+{
+ "gancho": "Entra comigo na Casa Onze",
+ "cenas": [
+  {
+   "foto": "fotos/sala-integrada.jpg",
+   "dur": 1.3,
+   "zoom": "in",
+   "cx": 0.3,
+   "texto": "Sala de frente para a mata"
+  },
+  {
+   "foto": "fotos/sala-sofa.jpg",
+   "dur": 1.1,
+   "zoom": "out",
+   "cx": 0.4
+  },
+  {
+   "foto": "fotos/jantar-vista.jpg",
+   "dur": 1.1,
+   "zoom": "in",
+   "cx": 0.45,
+   "texto": "Mesa para 10"
+  },
+  {
+   "foto": "fotos/varanda-mesa.jpg",
+   "dur": 1.1,
+   "zoom": "out",
+   "cx": 0.45,
+   "texto": "Varanda com vista"
+  },
+  {
+   "foto": "fotos/churrasqueira.jpg",
+   "dur": 1.0,
+   "zoom": "in",
+   "cx": 0.45,
+   "texto": "Churrasqueira"
+  },
+  {
+   "foto": "fotos/cozinha.jpg",
+   "dur": 1.0,
+   "zoom": "out",
+   "cx": 0.5,
+   "texto": "Cozinha completa"
+  },
+  {
+   "foto": "fotos/quarto-verde.jpg",
+   "dur": 1.0,
+   "zoom": "in",
+   "cx": 0.5,
+   "texto": "4 quartos"
+  },
+  {
+   "foto": "fotos/quarto-azul.jpg",
+   "dur": 1.0,
+   "zoom": "out",
+   "cx": 0.5
+  },
+  {
+   "foto": "fotos/84c52380.jpg",
+   "dur": 1.1,
+   "zoom": "in",
+   "texto": "Piscina no meio da mata"
+  },
+  {
+   "foto": "fotos/varanda-vista.jpg",
+   "dur": 2.2,
+   "zoom": "in",
+   "cx": 0.55,
+   "texto": "Casa Onze · Itaipava\nAté 10 pessoas",
+   "tam": 80,
+   "largura": 24,
+   "pos": "baixo"
+  }
+ ],
+ "largura_gancho": 26
+}

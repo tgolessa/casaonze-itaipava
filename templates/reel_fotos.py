@@ -73,10 +73,11 @@ def caixa(texto, tam, y, largura=18):
 
 
 def quadro(cena, t):
-    p = t / cena["dur"]
+    p = min(max(t / cena["dur"], 0.0), 1.0)
     z = 1.0 + 0.16 * p if cena.get("zoom", "in") == "in" else 1.16 - 0.16 * p
     im = cena["_im"]
     iw, ih = im.size
+    z = max(z, 1.0)
     cw, ch = iw / z, ih / z
     x, y = (iw - cw) / 2, (ih - ch) / 2
     return im.resize((W, H), Image.BILINEAR, box=(x, y, x + cw, y + ch))
@@ -90,7 +91,7 @@ def build(post_dir):
         c["_im"] = carregar(c["foto"], c.get("cx", 0.5))
         y = 1180 if c.get("pos") == "baixo" else 860
         c["_tl"] = caixa(c.get("texto"), c.get("tam", 92), y, c.get("largura", 18))
-    gancho = caixa(spec.get("gancho"), spec.get("tam_gancho", 74), 300, 22) if spec.get("gancho") else None
+    gancho = caixa(spec.get("gancho"), spec.get("tam_gancho", 74), 300, spec.get("largura_gancho", 22)) if spec.get("gancho") else None
 
     inicios, s = [], 0.0
     for c in cenas:
