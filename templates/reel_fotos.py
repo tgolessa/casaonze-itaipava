@@ -42,12 +42,12 @@ def fonte(tam):
     return f
 
 
-def carregar(rel):
+def carregar(rel, cx=0.5):
     im = ImageOps.exif_transpose(Image.open(ROOT / rel)).convert("RGB")
     iw, ih = im.size
     if iw / ih > 9 / 16:
         nw = int(ih * 9 / 16)
-        x = (iw - nw) // 2
+        x = int(min(max(cx * iw - nw / 2, 0), iw - nw))
         im = im.crop((x, 0, x + nw, ih))
     else:
         nh = int(iw * 16 / 9)
@@ -87,7 +87,7 @@ def build(post_dir):
     spec = json.loads((post_dir / "cenas.json").read_text(encoding="utf-8"))
     cenas = spec["cenas"]
     for c in cenas:
-        c["_im"] = carregar(c["foto"])
+        c["_im"] = carregar(c["foto"], c.get("cx", 0.5))
         y = 1180 if c.get("pos") == "baixo" else 860
         c["_tl"] = caixa(c.get("texto"), c.get("tam", 92), y, c.get("largura", 18))
     gancho = caixa(spec.get("gancho"), spec.get("tam_gancho", 74), 300, 22) if spec.get("gancho") else None
