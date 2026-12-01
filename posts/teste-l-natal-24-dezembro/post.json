@@ -1,10 +1,12 @@
 {
-  "status": "aprovado",
+  "status": "enviado_para_teste",
   "teste": true,
   "titulo": "24 de dezembro na Casa Onze",
   "publicar_em": "2026-12-01T16:55:19-03:00",
   "video": "reel.mp4",
   "capa": "reel_capa.jpg",
   "musica": "MPB afetiva com clima de fim de ano, como 'Ainda Bem' (Marisa Monte) ou 'Velha Infância' (Tribalistas); uma natalina suave em alta também funciona",
-  "legenda": "Como seria o seu 24 de dezembro na serra?\n\nCafé na varanda, piscina com os primos, churrasco, cochilo depois do almoço, pôr do sol, a família reunida na sala e a ceia na mesa grande.\n\nAbriu a última data para o Natal na Casa Onze. Reservas pelo link da bio.\n\nA Casa Onze recebe a sua família.\n📍 Itaipava, Petrópolis · Reservas pelo link da bio\n\n#itaipava #petropolis #natal #natalemfamilia #casanaserra"
+  "legenda": "Como seria o seu 24 de dezembro na serra?\n\nCafé na varanda, piscina com os primos, churrasco, cochilo depois do almoço, pôr do sol, a família reunida na sala e a ceia na mesa grande.\n\nAbriu a última data para o Natal na Casa Onze. Reservas pelo link da bio.\n\nA Casa Onze recebe a sua família.\n📍 Itaipava, Petrópolis · Reservas pelo link da bio\n\n#itaipava #petropolis #natal #natalemfamilia #casanaserra",
+  "enviado_em": "2026-12-01T19:57:05.150858+00:00",
+  "link_video": "https://raw.githubusercontent.com/tgolessa/casaonze-itaipava/main/posts/teste-l-natal-24-dezembro/reel.mp4"
 }
