@@ -89,7 +89,7 @@ def build(post_dir):
     for c in cenas:
         c["_im"] = carregar(c["foto"])
         y = 1180 if c.get("pos") == "baixo" else 860
-        c["_tl"] = caixa(c.get("texto"), c.get("tam", 92), y)
+        c["_tl"] = caixa(c.get("texto"), c.get("tam", 92), y, c.get("largura", 18))
     gancho = caixa(spec.get("gancho"), spec.get("tam_gancho", 74), 300, 22) if spec.get("gancho") else None
 
     inicios, s = [], 0.0

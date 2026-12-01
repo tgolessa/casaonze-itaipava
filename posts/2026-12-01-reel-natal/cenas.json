@@ -1,0 +1,44 @@
+{
+ "gancho": "Abriu uma data no Natal da Casa Onze",
+ "cenas": [
+  {
+   "foto": "fotos/IMG_7439.jpg",
+   "dur": 1.6,
+   "zoom": "in",
+   "texto": "Noite de Natal na serra"
+  },
+  {
+   "foto": "fotos/IMG_2696.jpg",
+   "dur": 1.4,
+   "zoom": "out",
+   "texto": "Mesa posta pra família toda"
+  },
+  {
+   "foto": "fotos/8baedc19.jpg",
+   "dur": 1.3,
+   "zoom": "in",
+   "texto": "Dia de piscina no meio da mata"
+  },
+  {
+   "foto": "fotos/IMG_3945.jpg",
+   "dur": 1.3,
+   "zoom": "in",
+   "texto": "Pôr do sol na borda"
+  },
+  {
+   "foto": "fotos/IMG_2697.jpg",
+   "dur": 1.4,
+   "zoom": "out",
+   "texto": "Ceia sem pressa"
+  },
+  {
+   "foto": "fotos/c4839de4.jpg",
+   "dur": 2.4,
+   "zoom": "in",
+   "texto": "Última data para o Natal\nReservas no link da bio",
+   "tam": 76,
+   "pos": "baixo",
+   "largura": 26
+  }
+ ]
+}
