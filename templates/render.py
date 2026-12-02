@@ -139,6 +139,10 @@ def render(pauta_path, reel=False):
     pauta_path = Path(pauta_path).resolve()
     p = json.loads(pauta_path.read_text(encoding="utf-8"))
     editoria = p["editoria"]
+    estilo = p.get("estilo", "original")
+    if estilo != "original" and not reel:
+        import estilos
+        return estilos.render_slides(estilo, p["slides"], pauta_path.parent / "imagens")
     H = 1920 if reel else 1350
     css = font_face() + CSS.replace("__COR__", CORES[editoria]).replace("__H__", str(H))
     if reel:
