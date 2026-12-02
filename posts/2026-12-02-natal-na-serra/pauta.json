@@ -1,0 +1,13 @@
+{
+  "estilo": "postal",
+  "editoria": "casa",
+  "assunto": "Natal na Casa Onze: última data aberta por cancelamento, contada como cartão-postal da ceia, da varanda, da sala e dos quartos",
+  "fontes": [],
+  "slides": [
+    {"foto": "fotos/jantar-mesa.jpg", "titulo": "Natal na serra", "texto": "Abriu uma data no Natal da Casa Onze."},
+    {"foto": "fotos/varanda-mesa.jpg", "titulo": "Café com vista", "texto": "A manhã do dia 25 começa na varanda, de frente para a serra."},
+    {"foto": "fotos/sala-sofa.jpg", "titulo": "Todo mundo junto", "texto": "Sala grande para a conversa depois da ceia."},
+    {"foto": "fotos/quarto-verde.jpg", "titulo": "Cama para todos", "texto": "4 quartos, até 10 pessoas."},
+    {"foto": "fotos/varanda-vista.jpg", "titulo": "Última data do Natal", "texto": "Reservas pelo link da bio."}
+  ]
+}
