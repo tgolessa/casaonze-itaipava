@@ -1,0 +1,81 @@
+{
+  "estilo": "poster",
+  "editoria": "roteiro",
+  "assunto": "Feirinha de Itaipava, polo de moda com 390 lojas no km 63 da BR-040, abre todos os dias de 3 a 31 de dezembro, das 10h às 19h, exceto no dia 25",
+  "fontes": [
+    "https://www.petropolisemcena.com.br/2026/12/funcionamento-especial-feirinha-de.html"
+  ],
+  "slides": [
+    {
+      "titulo": "Feirinha todo dia",
+      "chapeu": "3 a 31 de dezembro",
+      "linhas": [
+        [
+          "Horário",
+          "10h às 19h"
+        ],
+        [
+          "Fecha",
+          "Só no dia 25"
+        ],
+        [
+          "Onde",
+          "BR-040, km 63"
+        ],
+        [
+          "Lojas",
+          "390"
+        ]
+      ]
+    },
+    {
+      "titulo": "390 lojas",
+      "chapeu": "Lista de presentes resolvida",
+      "linhas": [
+        [
+          "Roupa",
+          "Bebês, crianças e adultos"
+        ],
+        [
+          "Casa",
+          "Decoração e utilidades"
+        ],
+        [
+          "Pets",
+          "Tem loja para eles"
+        ],
+        [
+          "Carro",
+          "Estacionamento grátis"
+        ]
+      ]
+    },
+    {
+      "titulo": "Pausa pro lanche",
+      "chapeu": "Praça de alimentação",
+      "linhas": [
+        [
+          "Manhã",
+          "Cafeteria"
+        ],
+        [
+          "Almoço",
+          "Restaurante e japonês"
+        ],
+        [
+          "Tarde",
+          "Pastel e salgado"
+        ],
+        [
+          "Doce",
+          "Sobremesas"
+        ]
+      ]
+    },
+    {
+      "foto": "fotos/varanda-vista.jpg",
+      "titulo": "Depois, a varanda",
+      "texto": "Sacolas no quarto, pé pra cima e a serra na frente. A Casa Onze fica em Itaipava."
+    }
+  ]
+}
