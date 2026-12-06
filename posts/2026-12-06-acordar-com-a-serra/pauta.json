@@ -1,0 +1,13 @@
+{
+  "estilo": "revista",
+  "editoria": "casa",
+  "assunto": "Os quartos da Casa Onze: janelas para a mata, madeira, roupa de cama clara e o daybed para a tarde",
+  "fontes": [],
+  "slides": [
+    {"foto": "fotos/quarto-verde.jpg", "chapeu": "Os quartos", "titulo": "Acordar com a <em>serra</em>", "texto": "4 quartos, até 10 pessoas e a mata lá fora."},
+    {"foto": "fotos/quarto-azul.jpg", "chapeu": "Quarto azul", "titulo": "A mata na <em>janela</em>", "texto": "Cama de casal, poltrona de leitura e a porta de vidro aberta para a serra."},
+    {"foto": "fotos/quarto-rosa-2.jpg", "chapeu": "Quarto rosa", "titulo": "Madeira e <em>luz baixa</em>", "texto": "Cabeceira de madeira e luminária para ler antes de dormir."},
+    {"foto": "fotos/daybed.jpg", "chapeu": "Depois do almoço", "titulo": "Cochilo da <em>tarde</em>", "texto": "Almofada, sombra e a luz entrando pela persiana."},
+    {"foto": "fotos/quarto-verde-2.jpg", "chapeu": "Casa Onze", "titulo": "Durma na <em>serra</em>", "texto": "Reservas pelo link da bio."}
+  ]
+}
