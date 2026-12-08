@@ -1,0 +1,10 @@
+{"estilo": "original", "editoria": "agenda",
+ "assunto": "Natal Cervejeiro, edição especial da Feira Deguste, na Praça da Águia (Praça Visconde de Mauá), Centro de Petrópolis, nos fins de semana de 11 a 13 e 18 a 20 de dezembro, entrada gratuita",
+ "fontes": ["https://soupetropolis.com/agenda/natal-cervejeiro/", "https://soupetropolis.com/2026/12/07/agenda-da-semana-natal-cervejeiro-mapping-natalino-e-mais-de-40-eventos-em-petropolis", "https://abihrj.com.br/noticias/petropolis-natal-cervejeiro-deguste-praca-visconde-de-maua-11-a-20-dezembro-2026", "https://www.petropolisemcena.com.br/2026/11/8-eventos-natalinos-para-curtir-em.html"],
+ "slides": [
+  {"tipo": "capa", "chapeu": "11 a 13 e 18 a 20/12 · grátis", "titulo": "Natal Cervejeiro", "subtitulo": "Dois fins de semana de cerveja artesanal, música e comida na Praça da Águia"},
+  {"tipo": "texto", "titulo": "A Deguste em clima de <em>Natal</em>", "texto": "É a edição de fim de ano da Feira Deguste, já tradicional em Petrópolis. Novidades das cervejarias artesanais e da cozinha, shows de estilos variados e a praça decorada para o Natal."},
+  {"tipo": "lista", "titulo": "Para a <em>turma</em> toda", "itens": ["Novidades das cervejarias artesanais", "Novidades gastronômicas", "Apresentações musicais", "Espaço kids para as crianças"]},
+  {"tipo": "servico", "titulo": "Para <em>ir</em>", "linhas": [["Quando", "11 a 13 e 18 a 20 de dezembro"], ["Horário", "Sextas, 18h às 23h. Sábados e domingos, 11h às 23h"], ["Onde", "Praça da Águia (Praça Visconde de Mauá), Centro de Petrópolis"], ["Quanto", "Entrada gratuita"], ["Instagram", "@feiradeguste"]]},
+  {"tipo": "casa", "foto": "fotos/churrasqueira.jpg", "titulo": "A saideira é em casa", "texto": "Da praça para a Casa Onze: churrasqueira, chopeira e a serra na janela."}
+ ]}
