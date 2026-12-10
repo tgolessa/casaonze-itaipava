@@ -1,0 +1,33 @@
+{
+  "estilo": "poster",
+  "editoria": "casa",
+  "assunto": "Natal na Casa Onze para um grupo de até 10 pessoas: a ceia preparada na cozinha, o almoço do dia 25 na churrasqueira e a última data aberta por cancelamento",
+  "fontes": [],
+  "slides": [
+    {
+      "foto": "fotos/jantar-gourmet.jpg",
+      "titulo": "Natal pra 10",
+      "texto": "Abriu uma data no Natal da Casa Onze. É a última."
+    },
+    {
+      "foto": "fotos/cozinha.jpg",
+      "titulo": "A ceia sai daqui",
+      "texto": "Fogão, forno e bancada para preparar a ceia sem pressa."
+    },
+    {
+      "foto": "fotos/churrasqueira.jpg",
+      "titulo": "Almoço do dia 25",
+      "texto": "Churrasqueira e chopeira na varanda gourmet."
+    },
+    {
+      "foto": "fotos/varanda-canto.jpg",
+      "titulo": "Conversa até tarde",
+      "texto": "Mesa na varanda, com a mata em volta."
+    },
+    {
+      "foto": "fotos/quarto-azul-2.jpg",
+      "titulo": "Última data aberta",
+      "texto": "4 quartos, até 10 pessoas. Reservas pelo link da bio."
+    }
+  ]
+}
