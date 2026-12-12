@@ -1,0 +1,92 @@
+{
+ "estilo": "postal",
+ "editoria": "agenda",
+ "assunto": "Natal na Estação Locanda, em Itaipava: Papai Noel das 15h às 19h em 12, 13 e 19 a 23 de dezembro e Cine Locanda com atrações natalinas aos domingos às 11h, entrada gratuita",
+ "fontes": [
+  "https://soupetropolis.com/agenda/natal-na-estacao-locanda/",
+  "https://soupetropolis.com/2026/12/11/37-eventos-para-curtir-neste-fim-de-semana-em-petropolis/"
+ ],
+ "slides": [
+  {
+   "chapeu": "Itaipava · grátis",
+   "titulo": "Natal na Locanda",
+   "texto": "Papai Noel e cinema para as crianças, em Itaipava.",
+   "linhas": [
+    [
+     "Quando",
+     "12, 13 e 19 a 23/12"
+    ],
+    [
+     "Onde",
+     "Estação Locanda"
+    ],
+    [
+     "Quanto",
+     "Grátis"
+    ]
+   ]
+  },
+  {
+   "chapeu": "Tardes de Natal",
+   "titulo": "O Papai Noel chegou",
+   "texto": "Ele fica no espaço da Estação Locanda das 15h às 19h.",
+   "linhas": [
+    [
+     "Sábado e domingo",
+     "12 e 13/12"
+    ],
+    [
+     "Depois",
+     "19 a 23/12"
+    ],
+    [
+     "Horário",
+     "15h às 19h"
+    ]
+   ]
+  },
+  {
+   "chapeu": "Domingos às 11h",
+   "titulo": "Cinema de domingo",
+   "texto": "O Cine Locanda recebe atrações de Natal para as crianças.",
+   "linhas": [
+    [
+     "13/12",
+     "Lojinha do Papai Noel"
+    ],
+    [
+     "20/12",
+     "Fada Azul"
+    ],
+    [
+     "27/12",
+     "Cantores da Floresta"
+    ]
+   ]
+  },
+  {
+   "chapeu": "Serviço",
+   "titulo": "Para ir",
+   "texto": "Programação no perfil @estacaolocanda.",
+   "linhas": [
+    [
+     "Quando",
+     "12, 13 e 19 a 23/12"
+    ],
+    [
+     "Onde",
+     "Estr. União e Indústria, 11.000"
+    ],
+    [
+     "Quanto",
+     "Entrada gratuita"
+    ]
+   ]
+  },
+  {
+   "foto": "fotos/sala-tv.jpg",
+   "titulo": "A sessão da noite",
+   "texto": "Depois do Papai Noel, o filme é no sofá da Casa Onze, com a família toda."
+  }
+ ]
+}
