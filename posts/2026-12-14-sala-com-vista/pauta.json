@@ -1,0 +1,38 @@
+{
+  "estilo": "revista",
+  "editoria": "casa",
+  "assunto": "A sala da Casa Onze: sofás, TV e varanda envidraçada voltada para o vale",
+  "fontes": [],
+  "slides": [
+    {
+      "foto": "fotos/sala-sofa.jpg",
+      "chapeu": "A sala",
+      "titulo": "Sala com <em>vista</em>",
+      "texto": "Sofá comprido, poltronas e a varanda logo depois do vidro."
+    },
+    {
+      "foto": "fotos/sala-tv.jpg",
+      "chapeu": "Fim de tarde",
+      "titulo": "Filme depois do <em>passeio</em>",
+      "texto": "TV grande, sofá fundo e almofada para todo mundo."
+    },
+    {
+      "foto": "fotos/varanda-canto.jpg",
+      "chapeu": "Na varanda",
+      "titulo": "Um canto para o <em>café</em>",
+      "texto": "Banco com almofadas, mesa de madeira e a mata ao lado."
+    },
+    {
+      "foto": "fotos/varanda-vista.jpg",
+      "chapeu": "Vidro aberto",
+      "titulo": "A sala vai até o <em>vale</em>",
+      "texto": "Abre a porta e a conversa continua na varanda."
+    },
+    {
+      "foto": "fotos/vista-varanda.jpg",
+      "chapeu": "Casa Onze",
+      "titulo": "Sua sala na <em>serra</em>",
+      "texto": "Até 10 pessoas. Reservas pelo link da bio."
+    }
+  ]
+}
