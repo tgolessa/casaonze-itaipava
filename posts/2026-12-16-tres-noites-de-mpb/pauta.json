@@ -1,0 +1,43 @@
+{
+  "estilo": "poster",
+  "editoria": "agenda",
+  "assunto": "Três últimas noites de 2026 no Soberano Jazz Club, na Estação Locanda, em Itaipava: Bicho Ruço (quinta, 17/12, 20h), Alexandra Santos com bossa nova (sexta, 18/12, 21h) e MPB4 60 anos (sábado, 19/12, 21h)",
+  "fontes": [
+    "https://www.soberanojazzclub.com.br/agenda",
+    "https://acontecenaserradorio.com.br/soberano-jazz-club-encerra-a-programacao-de-2026-com-tres-noites-dedicadas-a-musica-brasileira/",
+    "https://abihrj.com.br/noticias/petropolis-soberano-itaipava-mpb4-bicho-ruco-alexandra-santos-17-19-dezembro-2026",
+    "https://soupetropolis.com/2026/12/14/agenda-da-semana-natal-do-sesc-solsticio-do-som-e-mais-de-40-eventos-em-petropolis"
+  ],
+  "slides": [
+    {
+      "titulo": "Três noites de MPB",
+      "chapeu": "17 a 19 de dezembro",
+      "linhas": [["Quinta 17", "Bicho Ruço"], ["Sexta 18", "Alexandra Santos"], ["Sábado 19", "MPB4"], ["Onde", "Soberano, Itaipava"]]
+    },
+    {
+      "titulo": "Rock e MPB",
+      "chapeu": "Quinta, 17/12, 20h",
+      "linhas": [["Banda", "Bicho Ruço"], ["De Belchior", "a Titãs e Paralamas"], ["Ingressos", "A partir de R$ 25"], ["Clima", "Pra cantar junto"]]
+    },
+    {
+      "titulo": "Noite de bossa",
+      "chapeu": "Sexta, 18/12, 21h",
+      "linhas": [["Voz", "Alexandra Santos"], ["Banda", "Quinteto"], ["No roteiro", "Samba de Verão"], ["Ingressos", "A partir de R$ 40"]]
+    },
+    {
+      "titulo": "60 anos de MPB4",
+      "chapeu": "Sábado, 19/12, 21h",
+      "linhas": [["Desde", "1964"], ["Repertório", "Seis décadas de sucessos"], ["Ingressos", "A partir de R$ 90"], ["Detalhe", "Último show do ano"]]
+    },
+    {
+      "titulo": "Antes de ir",
+      "chapeu": "Estação Locanda, Itaipava",
+      "linhas": [["Endereço", "Estr. União e Indústria, 11.000"], ["Salão", "Abre às 18h"], ["Idade", "18 anos"], ["Ingressos", "Sympla e bilheteria"]]
+    },
+    {
+      "foto": "fotos/sala-sofa.jpg",
+      "titulo": "Depois do bis",
+      "texto": "A Casa Onze também fica em Itaipava. A noite termina no sofá, com a serra em silêncio lá fora."
+    }
+  ]
+}
