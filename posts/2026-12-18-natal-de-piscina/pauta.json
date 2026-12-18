@@ -1,0 +1,13 @@
+{
+  "estilo": "original",
+  "editoria": "casa",
+  "assunto": "Natal de verão na Casa Onze: manhã do dia 25 na piscina, cochilo no daybed, pôr do sol na borda e noite no jardim; última data do Natal aberta por cancelamento",
+  "fontes": [],
+  "slides": [
+    {"tipo": "capa", "chapeu": "Última data no Natal", "titulo": "Natal de piscina", "subtitulo": "Na serra, o dia 25 cai em pleno verão. E a Casa Onze tem piscina."},
+    {"tipo": "casa", "foto": "fotos/84c52380.jpg", "titulo": "Manhã do dia 25", "texto": "Café na mão, a piscina ao lado e a mata em volta."},
+    {"tipo": "casa", "foto": "fotos/daybed.jpg", "titulo": "Depois do almoço", "texto": "O almoço foi longo. O daybed fica na sombra."},
+    {"tipo": "casa", "foto": "fotos/IMG_3945.jpg", "titulo": "Fim de tarde na borda", "texto": "O céu fica laranja atrás da serra, com o pé ainda na água."},
+    {"tipo": "casa", "foto": "fotos/IMG_7439.jpg", "titulo": "Última data do Natal", "texto": "4 quartos, até 10 pessoas. Reservas pelo link da bio."}
+  ]
+}
