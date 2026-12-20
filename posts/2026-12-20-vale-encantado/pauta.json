@@ -1,0 +1,38 @@
+{
+  "estilo": "poster",
+  "editoria": "agenda",
+  "assunto": "Vale Encantado, espetáculo de luzes de Natal no Bosque Quitandinha, ao lado do Palácio Quitandinha, em Petrópolis: sessões de 25 a 27 de dezembro (e em janeiro), a partir das 18h, acendimento às 19h, ingressos a partir de R$ 34,90 no Sympla",
+  "fontes": [
+    "https://soupetropolis.com/agenda/vale-encantado/",
+    "https://soupetropolis.com/2026/11/17/vale-encantado-estreia-nesta-quinta-em-petropolis-com-espetaculo-de-luzes-neve-artificial-e-atracoes-para-toda-a-familia/",
+    "https://diariodorio.com/agenda/2026/10/28/vale-encantado-de-petropolis-muda-de-endereco-neste-natal.html",
+    "https://soupetropolis.com/2026/12/14/agenda-da-semana-natal-do-sesc-solsticio-do-som-e-mais-de-40-eventos-em-petropolis/"
+  ],
+  "slides": [
+    {
+      "titulo": "Vale Encantado",
+      "chapeu": "25 a 27 de dezembro",
+      "linhas": [["Onde", "Bosque Quitandinha"], ["Abre", "18h"], ["Luzes", "Acendem às 19h"], ["Ingressos", "A partir de R$ 34,90"]]
+    },
+    {
+      "titulo": "Um bosque aceso",
+      "chapeu": "Natal em Petrópolis",
+      "linhas": [["Jardim", "de Luzes"], ["Túnel", "todo em LED"], ["Moinho", "iluminado"], ["Árvore", "da Vida"]]
+    },
+    {
+      "titulo": "Neve na serra",
+      "chapeu": "Para as crianças",
+      "linhas": [["Show", "de neve artificial"], ["Guia", "O elfo Petrus"], ["Endereço novo", "Saiu do Palácio de Cristal"], ["Para quem", "Toda a família"]]
+    },
+    {
+      "titulo": "Antes de ir",
+      "chapeu": "Bosque Quitandinha",
+      "linhas": [["Endereço", "Av. República do Líbano, 170"], ["Fica", "Em frente ao lago"], ["Ingressos", "Sympla"], ["Janeiro", "2, 3 e 8 a 10"]]
+    },
+    {
+      "foto": "fotos/IMG_1729.jpg",
+      "titulo": "Depois das luzes",
+      "texto": "Na Casa Onze, a noite continua no jardim aceso, com a lua sobre a serra."
+    }
+  ]
+}
