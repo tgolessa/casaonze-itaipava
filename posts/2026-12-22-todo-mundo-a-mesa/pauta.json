@@ -1,0 +1,33 @@
+{
+  "estilo": "postal",
+  "editoria": "casa",
+  "assunto": "A mesa da Casa Onze: jantar longo para até 10 pessoas de frente para o vale, mesa posta, cozinha para cozinhar em turma, café na varanda e o jardim aceso à noite",
+  "fontes": [],
+  "slides": [
+    {
+      "foto": "fotos/jantar-vista.jpg",
+      "titulo": "Todo mundo à mesa",
+      "texto": "Mesa de madeira para dez, de frente para o vale."
+    },
+    {
+      "foto": "fotos/IMG_2697.jpg",
+      "titulo": "Mesa posta, sem pressa",
+      "texto": "O jantar começa cedo e a conversa vai longe."
+    },
+    {
+      "foto": "fotos/cozinha.jpg",
+      "titulo": "Cozinha a várias mãos",
+      "texto": "Espaço para a turma cozinhar junto."
+    },
+    {
+      "foto": "fotos/varanda-mesa.jpg",
+      "titulo": "No dia seguinte, café",
+      "texto": "Na mesa comprida da varanda, com vista."
+    },
+    {
+      "foto": "fotos/IMG_1729.jpg",
+      "titulo": "Boa noite, serra",
+      "texto": "4 quartos, até 10 pessoas. Reservas na bio."
+    }
+  ]
+}
