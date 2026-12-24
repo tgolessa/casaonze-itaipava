@@ -1,0 +1,74 @@
+{
+ "estilo": "original",
+ "editoria": "roteiro",
+ "assunto": "O que abre no feriadão de Natal em Itaipava e Petrópolis: horários de sábado e domingo (26 e 27/12) de Feirinha, Horto Mercado, Parque Paulo Rattes, Museu Imperial, Palácio de Cristal, Casa de Santos Dumont, Sesc Quitandinha, Parque Cremerie e Parnaso; o que fecha no dia 25",
+ "fontes": [
+  "https://soupetropolis.com/2026/12/23/confira-o-que-abre-e-fecha-neste-feriadao-do-natal-em-petropolis",
+  "https://aconteceempetropolis.com.br/2026/12/23/veja-o-que-abre-e-fecha-neste-feriadao-de-natal-em-petropolis/"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "chapeu": "Sábado e domingo · 26 e 27/12",
+   "titulo": "O que abre no feriadão",
+   "subtitulo": "Horários de Itaipava e do Centro de Petrópolis depois do Natal"
+  },
+  {
+   "tipo": "servico",
+   "titulo": "Em <em>Itaipava</em>",
+   "linhas": [
+    [
+     "Feirinha",
+     "10h às 19h · BR-040, km 62"
+    ],
+    [
+     "Horto Mercado",
+     "8h às 15h · União e Indústria, 9.500"
+    ],
+    [
+     "Parque Paulo Rattes",
+     "7h às 18h · União e Indústria, 10.000"
+    ]
+   ]
+  },
+  {
+   "tipo": "servico",
+   "titulo": "No <em>Centro</em>",
+   "linhas": [
+    [
+     "Museu Imperial",
+     "10h às 18h · Rua da Imperatriz, 220"
+    ],
+    [
+     "Palácio de Cristal",
+     "9h às 23h · Rua Alfredo Pachá"
+    ],
+    [
+     "Casa de Santos Dumont",
+     "10h às 17h · Rua do Encanto, 22"
+    ]
+   ]
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Mais <em>passeios</em>",
+   "itens": [
+    "Sesc Quitandinha: 10h às 17h",
+    "Museu Casa do Colono: 9h às 16h",
+    "Parque Cremerie: 8h às 17h",
+    "Parnaso: aberto todos os dias"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "titulo": "E no dia <em>25</em>",
+   "texto": "No Natal, museus, parques e a Feirinha fecham. O Palácio de Cristal abre das 14h às 22h. Os horários acima valem para sábado e domingo."
+  },
+  {
+   "tipo": "casa",
+   "foto": "fotos/varanda-vista.jpg",
+   "titulo": "Volta pra casa",
+   "texto": "Passeio de dia, varanda com vista no fim da tarde."
+  }
+ ]
+}
