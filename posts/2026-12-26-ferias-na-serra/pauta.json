@@ -1,0 +1,38 @@
+{
+  "estilo": "revista",
+  "editoria": "casa",
+  "assunto": "Férias de verão na Casa Onze: manhã de piscina, almoço na churrasqueira, tarde nas espreguiçadeiras, um quarto para cada família e a casa para planejar as férias de janeiro",
+  "fontes": [],
+  "slides": [
+    {
+      "foto": "fotos/c4839de4.jpg",
+      "chapeu": "Férias de verão",
+      "titulo": "Férias na <em>serra</em>",
+      "texto": "Piscina de manhã e a mata em volta da casa."
+    },
+    {
+      "foto": "fotos/churrasqueira.jpg",
+      "chapeu": "Meio-dia",
+      "titulo": "Almoço sem <em>hora</em>",
+      "texto": "Churrasqueira e bancada para a turma toda."
+    },
+    {
+      "foto": "fotos/f657fad3.jpg",
+      "chapeu": "Depois do almoço",
+      "titulo": "Tarde na <em>sombra</em>",
+      "texto": "Espreguiçadeiras entre as plantas, com um livro."
+    },
+    {
+      "foto": "fotos/quarto-rosa.jpg",
+      "chapeu": "À noite",
+      "titulo": "Um quarto para <em>cada um</em>",
+      "texto": "4 quartos para até 10 pessoas."
+    },
+    {
+      "foto": "fotos/8baedc19.jpg",
+      "chapeu": "Casa Onze",
+      "titulo": "Seu verão na <em>serra</em>",
+      "texto": "Consulte as datas pelo link da bio."
+    }
+  ]
+}
