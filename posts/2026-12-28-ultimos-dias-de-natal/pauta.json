@@ -1,0 +1,39 @@
+{
+  "estilo": "poster",
+  "editoria": "agenda",
+  "assunto": "Últimos dias da programação de Natal em Petrópolis: Natal Imperial no Palácio de Cristal até 4/1/2027, Natal do Sesc no Sesc Quitandinha até 6/1/2027 (árvore de 33 m, Casinha do Bom Velhinho) e a exposição Mais belo é o rio que corre no Sesc Quitandinha (terça a domingo e feriados, 10h às 17h), todos gratuitos",
+  "fontes": [
+    "https://soupetropolis.com/2026/12/26/10-eventos-para-curtir-neste-fim-de-semana-em-petropolis-19/",
+    "https://soupetropolis.com/agenda/natal-imperial/",
+    "https://soupetropolis.com/agenda/natal-do-sesc/",
+    "https://soupetropolis.com/agenda/exposicao-mais-belo-e-o-rio-que-corre/",
+    "https://soupetropolis.com/2026/12/21/agenda-da-semana-natal-imperial-ceias-natalinas-e-mais-de-20-eventos-em-petropolis/"
+  ],
+  "slides": [
+    {
+      "titulo": "Últimos dias de Natal",
+      "chapeu": "Até 6 de janeiro",
+      "linhas": [["Natal Imperial", "Até 4/1"], ["Natal do Sesc", "Até 6/1"], ["Exposição", "Sesc Quitandinha"], ["Entrada", "Gratuita"]]
+    },
+    {
+      "titulo": "Natal Imperial",
+      "chapeu": "Até segunda, 4/1",
+      "linhas": [["Onde", "Palácio de Cristal"], ["Endereço", "R. Alfredo Pachá, s/n, Centro"], ["Programa", "Música e cultura"], ["Entrada", "Gratuita"]]
+    },
+    {
+      "titulo": "Natal do Sesc",
+      "chapeu": "Até quarta, 6/1",
+      "linhas": [["Onde", "Sesc Quitandinha"], ["Árvore", "33 metros"], ["Papai Noel", "Casinha do Bom Velhinho"], ["Entrada", "Gratuita"]]
+    },
+    {
+      "titulo": "Rios no Sesc",
+      "chapeu": "Exposição no Quitandinha",
+      "linhas": [["Obras", "Mais de 100"], ["Artistas", "Mais de 40"], ["Horário", "Ter. a dom., 10h às 17h"], ["Entrada", "Gratuita"]]
+    },
+    {
+      "foto": "fotos/varanda-vista.jpg",
+      "titulo": "Volta para a serra",
+      "texto": "Passeio no Centro de dia e, à noite, a varanda da Casa Onze em Itaipava."
+    }
+  ]
+}
