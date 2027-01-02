@@ -1,0 +1,42 @@
+{
+  "estilo": "revista",
+  "editoria": "mesa",
+  "assunto": "Casa Ita, hotel boutique aos pés da Pedra de Itaipava, abre restaurante e bar também a não hóspedes: café da manhã, almoço e jantar todos os dias, menu do chef German Pegassano com queijos da Serra da Canastra, vinhos da Serra Gaúcha e produtores da Região Serrana; Rua Marcolino de Souza, 435, Itaipava",
+  "fontes": [
+    "https://diariodorio.com/gastronomia/2026/12/28/hotel-em-itaipava-inaugura-restaurante-aberto-ao-publico-com-menu-de-produtos-de-serras-brasileiras.html",
+    "https://www.mercadoeeventos.com.br/noticias/hotelaria/casa-ita-inaugura-em-itaipava-e-apresenta-novo-endereco-de-hotelaria-boutique-na-serra-fluminense/",
+    "https://abihrj.com.br/hoteis/petropolis-itaipava-casa-ita-restaurante-aberto-ao-publico-dezembro-2026"
+  ],
+  "slides": [
+    {
+      "chapeu": "Novo em Itaipava",
+      "titulo": "Casa Ita abre a <em>mesa</em>",
+      "texto": "O hotel Casa Ita abriu o restaurante e o bar para quem não está hospedado."
+    },
+    {
+      "chapeu": "O cardápio",
+      "titulo": "De serra em <em>serra</em>",
+      "texto": "Queijos da Serra da Canastra, vinhos da Serra Gaúcha e produtores da Região Serrana do Rio, no menu do chef German Pegassano."
+    },
+    {
+      "chapeu": "O lugar",
+      "titulo": "Aos pés da <em>Pedra</em>",
+      "texto": "Hotel boutique de 20 quartos ao pé da Pedra de Itaipava, num terreno de 12 mil m² com 3 mil m² de Mata Atlântica."
+    },
+    {
+      "titulo": "Para <em>ir</em>",
+      "linhas": [
+        ["Onde", "Rua Marcolino de Souza, 435, Itaipava"],
+        ["Quando", "Todos os dias"],
+        ["Serve", "Café, almoço e jantar"],
+        ["Hospedagem", "Não precisa"]
+      ]
+    },
+    {
+      "foto": "fotos/jantar-mesa.jpg",
+      "chapeu": "Casa Onze",
+      "titulo": "E à noite, a <em>sua mesa</em>",
+      "texto": "Almoço fora e jantar com a turma, para até 10 pessoas."
+    }
+  ]
+}
